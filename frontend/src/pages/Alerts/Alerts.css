@@ -1,0 +1,321 @@
+/* src/pages/Alerts/Alerts.css */
+
+.alerts-page {
+  width: 100%;
+}
+
+.alerts-header {
+  margin-bottom: 34px;
+}
+
+.alerts-header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.alerts-header p {
+  color: #64748b;
+  font-size: 18px;
+}
+
+.alerts-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.alerts-stat-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.alerts-stat-card p {
+  color: #475569;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.alerts-stat-card h2 {
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+.alerts-stat-card span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.alerts-stat-card.danger h2 {
+  color: #dc2626;
+}
+
+.alerts-stat-card.warning h2 {
+  color: #f97316;
+}
+
+.alerts-stat-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alerts-stat-icon.danger {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.alerts-stat-icon.warning {
+  background-color: #ffedd5;
+  color: #f97316;
+}
+
+.alerts-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.alert-tabs {
+  background-color: #e5e7eb;
+  border-radius: 999px;
+  padding: 5px;
+  display: inline-flex;
+  gap: 4px;
+}
+
+.alert-tabs button {
+  border: none;
+  background-color: transparent;
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.alert-tabs button.active {
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.alerts-search-box {
+  flex: 1;
+  max-width: 520px;
+  height: 46px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #94a3b8;
+}
+
+.alerts-search-box input {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  font-size: 15px;
+}
+
+.alerts-search-box:focus-within {
+  box-shadow: 0 0 0 2px #2563eb;
+  border-color: transparent;
+}
+
+.alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.alert-card {
+  border-radius: 16px;
+  padding: 26px 30px;
+  border: 1px solid #e5e7eb;
+}
+
+.alert-card.expired {
+  background-color: #fff1f2;
+  border-color: #fecaca;
+}
+
+.alert-card.expiring {
+  background-color: #fff7ed;
+  border-color: #fed7aa;
+}
+
+.alert-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.alert-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.alert-document-icon {
+  color: #94a3b8;
+}
+
+.alert-title h2 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.alert-title p {
+  color: #475569;
+  font-weight: 600;
+}
+
+.alert-badge {
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.alert-badge.expired {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.alert-badge.expiring {
+  background-color: #ffedd5;
+  color: #f97316;
+}
+
+.alert-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-bottom: 20px;
+}
+
+.alert-info-grid span {
+  display: block;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+.alert-info-grid strong {
+  color: #0f172a;
+  font-size: 18px;
+}
+
+.alert-card.expired .alert-info-grid strong {
+  color: #dc2626;
+}
+
+.alert-card.expiring .alert-info-grid strong {
+  color: #ea580c;
+}
+
+.alert-note {
+  background-color: rgba(255, 255, 255, 0.65);
+  border-radius: 12px;
+  padding: 14px 16px;
+  color: #475569;
+  font-weight: 600;
+}
+
+.alerts-empty {
+  background-color: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 16px;
+  padding: 42px;
+  text-align: center;
+  color: #64748b;
+}
+
+.alerts-empty h3 {
+  color: #0f172a;
+  margin: 12px 0 6px;
+}
+
+@media (max-width: 1200px) {
+  .alerts-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .alerts-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .alerts-search-box {
+    max-width: none;
+  }
+
+  .alert-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .alert-tabs {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .alert-card-top {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .alert-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===============================
+   ALERT BADGE TYPOGRAPHY FIX
+================================ */
+
+.alert-status-badge,
+.alert-card-status,
+.alert-badge {
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.1px !important;
+  padding: 8px 14px !important;
+  border-radius: 999px !important;
+  white-space: nowrap !important;
+}
+
+/* Nếu badge hết hạn đang dùng class danger/expired */
+.alert-status-badge.expired,
+.alert-card-status.expired,
+.alert-badge.expired,
+.alert-badge.danger {
+  color: #dc2626 !important;
+  background-color: #fee2e2 !important;
+}
+
+/* Nếu badge sắp hết hạn đang dùng class warning/expiring */
+.alert-status-badge.expiring,
+.alert-card-status.expiring,
+.alert-badge.expiring,
+.alert-badge.warning {
+  color: #ea580c !important;
+  background-color: #ffedd5 !important;
+}
